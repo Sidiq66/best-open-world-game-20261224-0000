@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Embermere Vale — The Lantern Courier</title>
+<link rel="icon" href="data:,">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #22301f;
+    background: radial-gradient(1200px 700px at 50% 38%, #3c5a34 0%, #22301f 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif;
+    overflow: hidden;
+  }
+  #wrap { text-align: center; }
+  canvas {
+    width: min(1280px, 100vw);
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.55), 0 0 0 3px rgba(255,214,130,0.35);
+    background: #79b657;
+    cursor: pointer;
+  }
+  #caption {
+    position: fixed; left: 50%; bottom: 6px; transform: translateX(-50%);
+    color: #ffe9b0; font-size: 13.5px; letter-spacing: 0.04em; white-space: nowrap;
+    background: rgba(24,20,14,0.55); padding: 3px 14px; border-radius: 999px;
+    pointer-events: none;
+  }
+  #caption b { color: #ffc440; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
